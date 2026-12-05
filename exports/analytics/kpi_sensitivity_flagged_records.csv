@@ -1,0 +1,5 @@
+scenario,transactions,total_sales_value,avg_sale_price
+All transactions,100000,85647425602.35,856474.26
+Excluding same-property same-day sales,92561,79284221054.96,856561.85
+Excluding sales dated before client record creation,36031,30945827435.53,858866.74
+Excluding both flags,33678,28951367861.22,859652.23

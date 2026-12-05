@@ -1,0 +1,18 @@
+{
+  "agencies.csv": "c400030b58af01705682831d8ec575a24512d266354bad013c7443185fad7936",
+  "agent_agencies.csv": "b62e943f93676a77de83b1848880ba4f5b2d0e12dcc1f878446e4164791a44f6",
+  "agents.csv": "42d267abf72ad19902de3f17faa96240b3d4e13f949fd13bfb2b4cf50ad842db",
+  "appraisals.csv": "b547da61e81670ae380f469f2892d3e498e2c0c6533064e0c4f8ada727a9fbf8",
+  "appraisers.csv": "6b88ca303d42a293121e2a7eaf4fff318f0d3d91bc04b5dada72890dd79b64cf",
+  "clients.csv": "d19578428d24965437c5289e97dbc3ab848b654ab40f6e37f58b00afd23d3a10",
+  "inspections.csv": "32b3ad9cfdd26466ded9913b2b4b356aa52daf403ce1ffd197f73e6937f33efa",
+  "inspectors.csv": "1e1aec70207f0155a61b96d75ef550c7dd4fb2c0504aa64d08d78399ca4f742e",
+  "neighbourhoods.csv": "7260ea93fe8e7817584caef0fbf75db21cda6fda7ff6507f0a27eaeb4d0a9c51",
+  "offers.csv": "055ba5c4fe33eb47d9597ff5cb3e8aeaf6df6e3ff59dd83c90f5e579adadd365",
+  "payment_methods.csv": "2b7d2382cb6b229b43f3cc583606fc8e611c198d48bc30f2cb678c8bf5df0ace",
+  "properties.csv": "a0164d8c75d009572ac1c71ae0d4d08c2a8e01576e2984841dcd89dd7430cc48",
+  "property_neighbourhoods.csv": "ce157c66a79ff2c586fcce74abe7762260c2f7f2443e4c9a909c3218bd2d8dba",
+  "property_types.csv": "75872f6a78ec2ed905220997d5ada30c41d672d43c7d59fc22df6023345cc840",
+  "repairs.csv": "ce6057cb082ee8985655d7dd2515dd84281fbda023f575f8e033090dfabd4968",
+  "transactions.csv": "1c3a2fac79ab967251e7d8f06675bb9869f63773852642fa293d68cff1c04feb"
+}

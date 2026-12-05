@@ -1,0 +1,9 @@
+property_type_id,type_name
+1,duplex
+2,single_family
+3,condo
+4,townhouse
+5,co_op
+6,land
+7,multi_family
+8,manufactured

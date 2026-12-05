@@ -1,0 +1,23 @@
+city,state,offers,accepted,rejected,acceptance_rate_all_pct,acceptance_rate_decided_pct
+New York,NY,2039,540,512,26.48,51.33
+Los Angeles,CA,1355,318,362,23.47,46.76
+Chicago,IL,1020,278,255,27.25,52.16
+Dallas,TX,783,184,202,23.5,47.67
+Houston,TX,714,191,183,26.75,51.07
+Atlanta,GA,697,185,176,26.54,51.25
+Phoenix,AZ,627,157,180,25.04,46.59
+Philadelphia,PA,558,138,148,24.73,48.25
+Miami,FL,547,133,154,24.31,46.34
+Boston,MA,501,116,121,23.15,48.95
+Detroit,MI,448,108,126,24.11,46.15
+San Francisco,CA,439,111,112,25.28,49.78
+Seattle,WA,426,108,121,25.35,47.16
+Minneapolis,MN,394,88,113,22.34,43.78
+San Diego,CA,334,94,90,28.14,51.09
+San Antonio,TX,278,67,75,24.1,47.18
+Denver,CO,267,49,81,18.35,37.69
+Charlotte,NC,259,60,80,23.17,42.86
+Austin,TX,235,66,67,28.09,49.62
+Nashville,TN,233,67,56,28.76,54.47
+Portland,OR,223,61,58,27.35,51.26
+Salt Lake City,UT,123,33,38,26.83,46.48

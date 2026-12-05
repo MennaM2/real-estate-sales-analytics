@@ -1,0 +1,14 @@
+feature,type,statistic,value,p_value,significant_at_5pct_uncorrected,significant_after_bonferroni
+log_offer_amount,numeric,ROC-AUC of the raw feature,0.49656472611758884,0.6688877473044925,False,False
+log_property_price,numeric,ROC-AUC of the raw feature,0.504029516600243,0.6159085085565317,False,False
+log_offer_to_price_ratio,numeric,ROC-AUC of the raw feature,0.49382932313074424,0.4423523996045817,False,False
+days_since_property_created,numeric,ROC-AUC of the raw feature,0.5056147627318636,0.4845341385862103,False,False
+client_prior_offers,numeric,ROC-AUC of the raw feature,0.4947477867116309,0.4539606576124533,False,False
+property_prior_offers,numeric,ROC-AUC of the raw feature,0.49846416180410236,0.8315812037162112,False,False
+log_prior_repair_cost,numeric,ROC-AUC of the raw feature,0.5026668307609017,0.6788178671323475,False,False
+latest_appraisal_to_offer_ratio,numeric,ROC-AUC of the raw feature,0.4980883022559328,0.8643028489191429,False,False
+property_type,categorical,Cramér's V,0.015211462679230178,0.9910123196869777,False,False
+city,categorical,Cramér's V,0.07180449078936121,0.1825342837086883,False,False
+offer_month,categorical,Cramér's V,0.04558331980730788,0.46508743145034004,False,False
+offer_dow,categorical,Cramér's V,0.018023180544018136,0.9467007361932508,False,False
+latest_inspection_result,categorical,Cramér's V,0.017348109198670372,0.6694192346447312,False,False

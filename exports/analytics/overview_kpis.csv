@@ -1,0 +1,2 @@
+total_properties,properties_with_sales,total_transactions,total_sales_value,avg_sale_price,median_sale_price,min_sale_price,max_sale_price,avg_property_price,median_property_price,total_clients,clients_with_transactions,total_agents,agents_with_transactions,total_offers,accepted_offers,offer_acceptance_rate_pct,offer_acceptance_rate_decided_pct,first_transaction_date,last_transaction_date
+12500,12435,100000,85647425602.35,856474.26,658774.09,85000.0,2399925.51,854447.98,664135.19,12500,12431,12500,12440,12500,3152,25.22,48.78,2021-01-06,2026-08-26

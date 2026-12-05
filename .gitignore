@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+.ipynb_checkpoints/
+logs/
+.venv/
+data/database/

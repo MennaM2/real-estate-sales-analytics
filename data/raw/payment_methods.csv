@@ -1,0 +1,7 @@
+payment_method_id,method_name
+1,fha_loan
+2,bridge_loan
+3,cash
+4,conventional_mortgage
+5,seller_financing
+6,va_loan

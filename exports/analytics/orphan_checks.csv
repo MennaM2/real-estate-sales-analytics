@@ -1,0 +1,7 @@
+relationship,orphan_rows
+transactions.agent_id,0
+transactions.client_id,0
+transactions.property_id,0
+transactions.payment_method_id,0
+offers.client_id,0
+offers.property_id,0

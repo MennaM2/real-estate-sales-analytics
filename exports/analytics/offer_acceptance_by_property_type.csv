@@ -1,0 +1,9 @@
+property_type,offers,accepted,rejected,acceptance_rate_all_pct,acceptance_rate_decided_pct
+duplex,4598,1124,1213,24.45,48.1
+single_family,1776,457,465,25.73,49.57
+condo,1425,378,400,26.53,48.59
+townhouse,1143,285,289,24.93,49.65
+co_op,1061,280,267,26.39,51.19
+land,911,226,235,24.81,49.02
+multi_family,857,224,233,26.14,49.02
+manufactured,729,178,208,24.42,46.11

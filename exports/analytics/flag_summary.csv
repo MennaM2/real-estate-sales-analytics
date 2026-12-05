@@ -1,0 +1,6 @@
+table_name,flag,flagged_rows,total_rows
+transactions,flag_same_day_property_sale,7439,100000
+transactions,flag_sale_before_client_created,63969,100000
+offers,flag_offer_before_client_created,8143,12500
+clients,flag_duplicate_email,6,12500
+repairs,flag_future_date,10,12500

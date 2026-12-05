@@ -1,0 +1,82 @@
+check,table,column,description,affected_rows,total_rows,pct_affected,severity,treatment
+pk_unique_not_null,property_types,property_type_id,Primary key property_type_id duplicated or null,0,8,0.0,ok,None needed
+pk_unique_not_null,payment_methods,payment_method_id,Primary key payment_method_id duplicated or null,0,6,0.0,ok,None needed
+pk_unique_not_null,neighbourhoods,neighbourhood_id,Primary key neighbourhood_id duplicated or null,0,1563,0.0,ok,None needed
+pk_unique_not_null,agencies,agency_id,Primary key agency_id duplicated or null,0,1563,0.0,ok,None needed
+pk_unique_not_null,agents,agent_id,Primary key agent_id duplicated or null,0,12500,0.0,ok,None needed
+pk_unique_not_null,clients,client_id,Primary key client_id duplicated or null,0,12500,0.0,ok,None needed
+pk_unique_not_null,properties,property_id,Primary key property_id duplicated or null,0,12500,0.0,ok,None needed
+pk_unique_not_null,appraisers,appraiser_id,Primary key appraiser_id duplicated or null,0,1563,0.0,ok,None needed
+pk_unique_not_null,inspectors,inspector_id,Primary key inspector_id duplicated or null,0,1563,0.0,ok,None needed
+pk_unique_not_null,agent_agencies,agent_agency_id,Primary key agent_agency_id duplicated or null,0,12500,0.0,ok,None needed
+pk_unique_not_null,property_neighbourhoods,property_neighbourhood_id,Primary key property_neighbourhood_id duplicated or null,0,12500,0.0,ok,None needed
+pk_unique_not_null,transactions,transaction_id,Primary key transaction_id duplicated or null,0,100000,0.0,ok,None needed
+pk_unique_not_null,offers,offer_id,Primary key offer_id duplicated or null,0,12500,0.0,ok,None needed
+pk_unique_not_null,appraisals,appraisal_id,Primary key appraisal_id duplicated or null,0,12500,0.0,ok,None needed
+pk_unique_not_null,inspections,inspection_id,Primary key inspection_id duplicated or null,0,12500,0.0,ok,None needed
+pk_unique_not_null,repairs,repair_id,Primary key repair_id duplicated or null,0,12500,0.0,ok,None needed
+exact_duplicate_rows,property_types,,Fully identical rows,0,8,0.0,ok,None needed
+exact_duplicate_rows,payment_methods,,Fully identical rows,0,6,0.0,ok,None needed
+exact_duplicate_rows,neighbourhoods,,Fully identical rows,0,1563,0.0,ok,None needed
+exact_duplicate_rows,agencies,,Fully identical rows,0,1563,0.0,ok,None needed
+exact_duplicate_rows,agents,,Fully identical rows,0,12500,0.0,ok,None needed
+exact_duplicate_rows,clients,,Fully identical rows,0,12500,0.0,ok,None needed
+exact_duplicate_rows,properties,,Fully identical rows,0,12500,0.0,ok,None needed
+exact_duplicate_rows,appraisers,,Fully identical rows,0,1563,0.0,ok,None needed
+exact_duplicate_rows,inspectors,,Fully identical rows,0,1563,0.0,ok,None needed
+exact_duplicate_rows,agent_agencies,,Fully identical rows,0,12500,0.0,ok,None needed
+exact_duplicate_rows,property_neighbourhoods,,Fully identical rows,0,12500,0.0,ok,None needed
+exact_duplicate_rows,transactions,,Fully identical rows,0,100000,0.0,ok,None needed
+exact_duplicate_rows,offers,,Fully identical rows,0,12500,0.0,ok,None needed
+exact_duplicate_rows,appraisals,,Fully identical rows,0,12500,0.0,ok,None needed
+exact_duplicate_rows,inspections,,Fully identical rows,0,12500,0.0,ok,None needed
+exact_duplicate_rows,repairs,,Fully identical rows,0,12500,0.0,ok,None needed
+missing_values,agent_agencies,end_date,Null values (open-ended agency tenure; not an error),6842,12500,54.74,info,Kept as NULL
+orphan_foreign_key,properties,property_type_id,property_type_id not found in property_types.property_type_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,agent_agencies,agent_id,agent_id not found in agents.agent_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,agent_agencies,agency_id,agency_id not found in agencies.agency_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,property_neighbourhoods,property_id,property_id not found in properties.property_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,property_neighbourhoods,neighbourhood_id,neighbourhood_id not found in neighbourhoods.neighbourhood_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,transactions,agent_id,agent_id not found in agents.agent_id,0,100000,0.0,ok,None needed
+orphan_foreign_key,transactions,client_id,client_id not found in clients.client_id,0,100000,0.0,ok,None needed
+orphan_foreign_key,transactions,property_id,property_id not found in properties.property_id,0,100000,0.0,ok,None needed
+orphan_foreign_key,transactions,payment_method_id,payment_method_id not found in payment_methods.payment_method_id,0,100000,0.0,ok,None needed
+orphan_foreign_key,offers,client_id,client_id not found in clients.client_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,offers,property_id,property_id not found in properties.property_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,appraisals,property_id,property_id not found in properties.property_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,appraisals,appraiser_id,appraiser_id not found in appraisers.appraiser_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,inspections,property_id,property_id not found in properties.property_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,inspections,inspector_id,inspector_id not found in inspectors.inspector_id,0,12500,0.0,ok,None needed
+orphan_foreign_key,repairs,property_id,property_id not found in properties.property_id,0,12500,0.0,ok,None needed
+unparseable_dates,agent_agencies,start_date,Values that are not valid dates,0,12500,0.0,ok,None needed
+unparseable_dates,agent_agencies,end_date,Values that are not valid dates,0,12500,0.0,ok,None needed
+future_dates,agent_agencies,end_date,Dates later than the as-of date 2026-12-06,1378,12500,11.02,info,Kept (plausible scheduled end)
+unparseable_dates,appraisals,appraisal_date,Values that are not valid dates,0,12500,0.0,ok,None needed
+unparseable_dates,clients,created_at,Values that are not valid dates,0,12500,0.0,ok,None needed
+unparseable_dates,inspections,inspection_date,Values that are not valid dates,0,12500,0.0,ok,None needed
+unparseable_dates,offers,offer_date,Values that are not valid dates,0,12500,0.0,ok,None needed
+unparseable_dates,properties,created_at,Values that are not valid dates,0,12500,0.0,ok,None needed
+unparseable_dates,property_neighbourhoods,assigned_date,Values that are not valid dates,0,12500,0.0,ok,None needed
+unparseable_dates,repairs,repair_date,Values that are not valid dates,0,12500,0.0,ok,None needed
+future_dates,repairs,repair_date,Dates later than the as-of date 2026-12-06,10,12500,0.08,low,Kept; flagged
+unparseable_dates,transactions,transaction_date,Values that are not valid dates,0,100000,0.0,ok,None needed
+end_before_start,agent_agencies,end_date,end_date earlier than start_date,0,12500,0.0,ok,None needed
+non_positive_amount,transactions,sale_price,Amount <= 0,0,100000,0.0,ok,None needed
+non_positive_amount,properties,price,Amount <= 0,0,12500,0.0,ok,None needed
+non_positive_amount,offers,offer_amount,Amount <= 0,0,12500,0.0,ok,None needed
+non_positive_amount,appraisals,appraised_value,Amount <= 0,0,12500,0.0,ok,None needed
+non_positive_amount,repairs,cost,Amount <= 0,0,12500,0.0,ok,None needed
+zip_code_format,properties,zip_code,ZIP code shorter than 5 digits (leading zero lost),0,12500,0.0,ok,None needed
+zip_code_format,agencies,zip_code,ZIP code shorter than 5 digits (leading zero lost),0,1563,0.0,ok,None needed
+email_format,clients,email,Malformed e-mail,0,12500,0.0,ok,None needed
+email_format,agents,email,Malformed e-mail,0,12500,0.0,ok,None needed
+unexpected_category,offers,status,"status outside ['accepted', 'rejected', 'countered', 'submitted', 'withdrawn']",0,12500,0.0,ok,None needed
+unexpected_category,inspections,result,"result outside ['passed', 'passed_with_notes', 'failed']",0,12500,0.0,ok,None needed
+duplicate_client_email,clients,email,"Client rows sharing an e-mail address (3 addresses); different client_id / phone, so not merged",6,12500,0.05,low,"Flagged (flag_duplicate_email), not merged"
+same_property_same_day_sales,transactions,property_id,Several sales of the same property on the same date,7439,100000,7.44,medium,Kept; flagged (flag_same_day_property_sale)
+sale_before_client_created,transactions,client_id,Transaction dated before the client's created_at,63969,100000,63.97,high,Kept; flagged (flag_sale_before_client_created); clients.created_at is not used as first-purchase date
+offer_before_client_created,offers,client_id,Offer dated before the client's created_at,8143,12500,65.14,high,Kept; flagged (flag_offer_before_client_created)
+sale_before_property_created,transactions,property_id,Sale dated before property created_at,0,100000,0.0,ok,None needed
+offer_before_property_created,offers,property_id,Offer dated before property created_at,0,12500,0.0,ok,None needed
+extreme_sales_per_property,transactions,property_id,"Properties with > 24 recorded sales (Q3 + 3·IQR); they hold 17,266 transactions; max = 888 sales of one property",17266,100000,17.27,medium,Kept; property-level metrics reported with caution
+properties_without_sales,properties,property_id,Properties with no transaction,65,12500,0.52,info,Kept
